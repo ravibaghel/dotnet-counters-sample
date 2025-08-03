@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "1CyoWceN5WrXUP+rlyfi2A+X9xq8LZ5K3f9fgwej/os=",
+  "Source": "dotnet-counters-sample",
+  "BasePath": "_content/dotnet-counters-sample",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\dotnet-counters-sample.props" />
+</Project>

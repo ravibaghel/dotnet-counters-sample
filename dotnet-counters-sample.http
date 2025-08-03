@@ -1,0 +1,6 @@
+@dotnet_counters_sample_HostAddress = http://localhost:5178
+
+GET {{dotnet_counters_sample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
